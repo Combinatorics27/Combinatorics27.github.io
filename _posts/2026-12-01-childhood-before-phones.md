@@ -6,7 +6,7 @@ categories: til
 
 ask any elder about their childhood, and they will happily tell you everything. one common theme would be how they played a lot with neighbours and other people in their town/village. that is now rarer. 
 
-multiple factors and i'm definitely falling prey to the spotlight effect, but i think one major factor is the proliferation of mobile phones. each of us has it now. so when you're bored, the path of least resistance is to take your phone out. in computer science, you could call this the greedy strategy.
+multiple factors and i'm definitely falling prey to the ~~spotlight effect~~streetlight effect, but i think one major factor is the proliferation of mobile phones. each of us has it now. so when you're bored, the path of least resistance is to take your phone out. in computer science, you could call this the greedy strategy.
 
 but there's a problem with greedy strategies - they feel correct intuitively but for most problems, they don't lead to the optimal outcome.
 
