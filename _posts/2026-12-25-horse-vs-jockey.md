@@ -1,6 +1,6 @@
 ---
 title: "til: horse vs jockey"
-date: 2026-03-31
+date: 2026-12-25
 categories: til
 ---
 
