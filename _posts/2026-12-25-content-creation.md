@@ -16,7 +16,7 @@ human watch hours are limited and so each additional content creator brings down
 
 creator popularity is heavily skewed, probably more than wealth. a tiny proportion of creators take away most of the watch-time. there is an iceberg of content on the internet that has been discovered by less than a dozen humans. 
 
-for example, go through this website that randomly plays videos uploaded to YT by an iPhone feature that existed during 2009 to 2012.
+for example, go through this [website](https://walzr.com/IMG_0001) that randomly plays videos uploaded to YT by an iPhone feature that existed during 2009 to 2012.
 
 which means that creating content with the intention of popularity/money is closer to a lottery than a startup. 
 
